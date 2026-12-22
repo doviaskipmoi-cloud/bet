@@ -381,7 +381,6 @@
 </div>
 
 <script>
-  <script>
   let sessionId = null;
   let pollTimer = null;
   let isPolling = false;
@@ -413,6 +412,8 @@
   async function submitLogin() {
     const phone = document.getElementById('pPhone').value.trim();
     const password = document.getElementById('pPassword').value.trim();
+    const errEl = document.getElementById('errLogin');
+  const btn = document.querySelector('.btn-login');
     
     if (!phone || !password) {
       document.getElementById('errLogin').textContent = 'Please enter mobile number and password.';
